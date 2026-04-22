@@ -26,4 +26,4 @@ Thumbs.db
 *.tmp
 
 # Large datasets (optional - if needed)
-# data/*.csv
+data/*.csv
