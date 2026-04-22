@@ -54,7 +54,7 @@ This includes:
 
 ### 📦 Online Order vs Rating
 
-![Online Order](images/online_vs_rating.png)
+![Online Order](images/onlineordervsrate.png)
 
 * Minimal difference in ratings
 * Online ordering improves reach, not necessarily satisfaction
@@ -63,7 +63,7 @@ This includes:
 
 ### 🪑 Table Booking vs Rating
 
-![Table Booking](images/booking_vs_rating.png)
+![Table Booking](images/booktablevsrate.png)
 
 * Restaurants with table booking show **higher and more consistent ratings**
 * Indicates better service quality and premium experience
@@ -72,7 +72,7 @@ This includes:
 
 ### 💰 Cost vs Rating
 
-![Cost vs Rating](images/cost_vs_rating.png)
+![Cost vs Rating](images/ratevscost.png)
 
 * Mid-to-high priced restaurants perform better
 * Extremely high prices do not guarantee higher ratings
@@ -81,7 +81,7 @@ This includes:
 
 ### 📈 Votes vs Rating
 
-![Votes vs Rating](images/votes_vs_rating.png)
+![Votes vs Rating](images/ratevsvotes.png)
 
 * Strong positive relationship between **votes and ratings**
 * Popular restaurants tend to maintain better quality
